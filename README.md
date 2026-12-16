@@ -37,3 +37,6 @@ Hardik Barot
 
 ## Project Notebook
 See the Jupyter Notebook in this repository for the Python code and model implementation.
+## AI Prediction Screenshot
+
+![Fashion MNIST AI Prediction](fashion_mnist_prediction.png)
